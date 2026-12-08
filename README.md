@@ -1,6 +1,3 @@
-## Hi there 👋
-
-<!--
 # Hi there, I'm Keorapetse Wayne Tau 👋
 
 I am an aspiring **Software Developer** based in South Africa, currently pursuing a **Diploma in Information Technology (specializing in Software Development)** at **Belgium Campus iTversity** (Class of 2027). 
@@ -23,4 +20,4 @@ I am an aspiring **Software Developer** based in South Africa, currently pursuin
 
 ### 📫 Connect with Me
 * **LinkedIn:** [Connect with me on LinkedIn](www.linkedin.com/in/keorapetse-tau-abb856397)*
--->
+
