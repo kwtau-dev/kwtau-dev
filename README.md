@@ -1,16 +1,26 @@
 ## Hi there 👋
 
 <!--
-**kwtau-dev/kwtau-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Keorapetse Wayne Tau 👋
 
-Here are some ideas to get you started:
+I am an aspiring **Software Developer** based in South Africa, currently pursuing a **Diploma in Information Technology (specializing in Software Development)** at **Belgium Campus iTversity** (Class of 2027). 
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### 🛠️ Tech Stack & Tools
+
+**Languages**
+* **Core:** C#, JavaScript, SQL / T-SQL
+* **Web:** HTML5, CSS3
+
+**Frameworks**
+* **IoT & Automation:** Node-RED, MQTT, REST APIs
+
+---
+
+### 🌱 Currently Learning & Building
+
+---
+
+### 📫 Connect with Me
+* **LinkedIn:** [Connect with me on LinkedIn](www.linkedin.com/in/keorapetse-tau-abb856397)*
 -->
